@@ -29,7 +29,7 @@ function Footer() {
         <div className="footer-link-wrapper">
           <div className="footer-link-items">
             <h2>About Us</h2>
-            <Link to="/sign-up">How it works</Link>
+            <Link to="sign-up">How it works</Link>
             <Link to="/">Testimonials</Link>
             <Link to="/">Careers</Link>
             <Link to="/">Investors</Link>
@@ -48,7 +48,7 @@ function Footer() {
         <div className="footer-link-wrapper">
           <div className="footer-link-items">
             <h2>Videos</h2>
-            <Link to="/sign-up">Submit Video</Link>
+            <Link to="/">Submit Video</Link>
             <Link to="/">Ambassadors</Link>
             <Link to="/">Influencers</Link>
             <Link to="/">Careers</Link>
@@ -58,10 +58,10 @@ function Footer() {
 
           <div className="footer-link-items">
             <h2>Social Media</h2>
-            <Link to="/https://instagram.com">Instagram</Link>
-            <Link to="/https://facebook.com">Facebook</Link>
-            <Link to="/https://youtube.com">Youtube</Link>
-            <Link to="/https://x.com">Twitter</Link>
+            <Link to="https://instagram.com">Instagram</Link>
+            <Link to="https://facebook.com">Facebook</Link>
+            <Link to="https://youtube.com">Youtube</Link>
+            <Link to="https://x.com">Twitter</Link>
           </div>
         </div>
       </div>
@@ -79,7 +79,7 @@ function Footer() {
           <div className="social-icons">
             <Link
               className="social-icon-link facebook"
-              to="/https://facebook.com"
+              to="https://facebook.com"
               target="_blank"
               aria-label="Facebook"
             >
@@ -87,7 +87,7 @@ function Footer() {
             </Link>
             <Link
               className="social-icon-link instagram"
-              to="/https://instagram.com"
+              to="https://instagram.com"
               target="_blank"
               aria-label="Instagram"
             >
@@ -95,7 +95,7 @@ function Footer() {
             </Link>
             <Link
               className="social-icon-link twitter"
-              to="/https://x.com"
+              to="https://x.com"
               target="_blank"
               aria-label="X-Twitter"
             >
@@ -103,7 +103,7 @@ function Footer() {
             </Link>
             <Link
               className="social-icon-link whatsapp"
-              to="/https://whatsapp.com"
+              to="https://wa.me/233552649953"
               target="_blank"
               aria-label="Whatsapp"
             >
