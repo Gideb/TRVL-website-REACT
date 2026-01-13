@@ -1,4 +1,5 @@
 import React from "react";
+import { Analytics } from "@vercel/analytics/react";
 import Navbar from "./components/Navbar";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./App.css";
@@ -7,22 +8,21 @@ import Products from "./components/pages/Products";
 import Services from "./components/pages/Services";
 import SignUp from "./components/pages/SignUp";
 
-
 function App() {
   return (
     <>
+      <Analytics />
+
       <Router>
         <Navbar />
 
         <Routes>
-          <Route path="/" Component={Home} />
-          <Route path="/products" Component={Products} />
-          <Route path="/services" Component={Services} />
-          <Route path="/sign-up" Component={SignUp} />
+          <Route path="/" element={<Home />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/sign-up" element={<SignUp />} />
         </Routes>
       </Router>
-
-    
     </>
   );
 }
